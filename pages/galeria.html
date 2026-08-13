@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../favicon.png">
+
+    <title>Galería | El Fogón</title>
+
+    <meta
+        name="description"
+        content="Galería de El Fogón - Pollos a la Brasa. Conoce nuestros platos: pollo a la brasa, broaster, chifa, caldos, salchipapas y más."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Material Symbols -->
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+    <header class="header" id="header">
+
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo">
+
+                <div class="logo-icon">
+                    <img src="../img/logo.jpeg" alt="Logo El Fogón">
+                </div>
+
+                <div class="logo-text">
+
+                    <strong>EL FOGÓN</strong>
+                    <span>POLLOS A LA BRASA</span>
+                </div>
+
+            </a>
+
+            <nav class="nav" id="nav">
+
+                <a href="../index.html#inicio" class="nav-link">
+                    Inicio
+                </a>
+
+                <a href="carta.html" class="nav-link">
+                    Carta
+                </a>
+
+                <a href="nosotros.html" class="nav-link">
+                    Nosotros
+                </a>
+
+                <a href="galeria.html" class="nav-link active">
+                    Galería
+                </a>
+
+                <a href="contacto.html" class="nav-link">
+                    Contacto
+                </a>
+
+            </nav>
+
+            <a href="https://wa.me/51910795135" target="_blank" class="header-button">
+                <span class="material-symbols-outlined">
+                    call
+                </span>
+
+                <div>
+                    <small>PEDIDOS</small>
+                    <strong>910 795 135</strong>
+                </div>
+            </a>
+
+            <button class="menu-button" id="menuButton">
+                <span class="material-symbols-outlined">
+                    menu
+                </span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         BANNER GALERÍA
+    ========================================== -->
+    <section class="hero carta-hero">
+
+        <div class="hero-slide active" style="background-image: url('../img/pollos.png')"></div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    <span></span>
+                    GALERÍA
+                </div>
+
+                <h1>
+                    NUESTROS PLATOS
+                    <br>
+                    <span>Y MÁS</span>
+                </h1>
+
+                <p>
+                    Un vistazo a nuestro sabor: pollo a la brasa,
+                    broaster, chifa, caldos, salchipapas y mucho más.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         GALERÍA COMPLETA
+    ========================================== -->
+    <main class="gallery-section" id="galeria">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span class="section-subtitle">
+                    GALERÍA
+                </span>
+
+                <h2>
+                    CONOCE NUESTROS PLATOS
+                </h2>
+
+                <div class="section-line"></div>
+
+            </div>
+
+
+            <div class="gallery-filter">
+
+                <button class="gallery-filter-btn active" data-filter="all">
+                    Todos
+                </button>
+
+                <button class="gallery-filter-btn" data-filter="brasa">
+                    Pollo a la Brasa
+                </button>
+
+                <button class="gallery-filter-btn" data-filter="broaster">
+                    Broaster
+                </button>
+
+                <button class="gallery-filter-btn" data-filter="chifa">
+                    Chifa
+                </button>
+
+                <button class="gallery-filter-btn" data-filter="caldos">
+                    Caldos
+                </button>
+
+                <button class="gallery-filter-btn" data-filter="extras">
+                    Salchipapas y Extras
+                </button>
+
+            </div>
+
+
+            <div class="gallery-masonry">
+
+                <div class="gallery-card" data-category="brasa">
+                    <img
+                        src="https://images.unsplash.com/photo-1598514982901-ae627e4f5f6c?auto=format&fit=crop&w=1000&q=80"
+                        alt="1/4 Pollo a la Brasa"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Pollo a la Brasa</h3>
+                        <span>El sabor de casa</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card tall" data-category="broaster">
+                    <img
+                        src="https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=1000&q=80"
+                        alt="Pollo Broaster"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Pollo Broaster</h3>
+                        <span>Crujiente por fuera</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-category="chifa">
+                    <img
+                        src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=80"
+                        alt="Arroz Chaufa"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Arroz Chaufa</h3>
+                        <span>Con la sazón de El Fogón</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-category="caldos">
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=80"
+                        alt="Caldo de Pollo"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Caldo de Pollo</h3>
+                        <span>Casero y reconfortante</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-category="extras">
+                    <img
+                        src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1000&q=80"
+                        alt="Salchipapas"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Salchipapas</h3>
+                        <span>Para compartir</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card tall" data-category="brasa">
+                    <img
+                        src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=1000&q=80"
+                        alt="Pollo Entero a la Brasa"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Pollo Entero</h3>
+                        <span>Ideal para la familia</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-category="extras">
+                    <img
+                        src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1000&q=80"
+                        alt="Papas Fritas"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Papas Fritas</h3>
+                        <span>Doradas y crujientes</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-category="brasa">
+                    <img
+                        src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1000&q=80"
+                        alt="1/2 Pollo a la Brasa"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>1/2 Pollo a la Brasa</h3>
+                        <span>Acompañado de papas y ensalada</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-category="broaster">
+                    <img
+                        src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1000&q=80"
+                        alt="Broaster Mixto"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Broaster Mixto</h3>
+                        <span>Jugoso por dentro</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-category="chifa">
+                    <img
+                        src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=1000&q=80"
+                        alt="Chaufa especial"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Chaufa Especial</h3>
+                        <span>Nuestra especialidad</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card tall" data-category="caldos">
+                    <img
+                        src="https://images.unsplash.com/photo-1604909052743-94e838986d24?auto=format&fit=crop&w=1000&q=80"
+                        alt="Aguadito Especial"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Aguadito Especial</h3>
+                        <span>Bien sazonado</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-category="extras">
+                    <img
+                        src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1000&q=80"
+                        alt="Ensalada Fresca"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Ensalada Fresca</h3>
+                        <span>De la casa</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-category="brasa">
+                    <img
+                        src="https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=1000&q=80"
+                        alt="1/8 de Brasa"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>1/8 de Brasa</h3>
+                        <span>Porción personal</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-category="chifa">
+                    <img
+                        src="https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=1000&q=80"
+                        alt="Chaufa"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Chaufa</h3>
+                        <span>Con la sazón del fogón</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card" data-category="extras">
+                    <img
+                        src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=80"
+                        alt="Milaneza"
+                    >
+                    <div class="gallery-overlay">
+                        <h3>Milaneza</h3>
+                        <span>Crocante y sabrosa</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================================
+         LIGHTBOX
+    ========================================== -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="lightbox-close" id="lightboxClose">
+            <span class="material-symbols-outlined">
+                close
+            </span>
+        </button>
+
+        <img src="" alt="" id="lightboxImg">
+
+        <p id="lightboxCaption"></p>
+
+    </div>
+
+
+    <!-- =========================================
+         CONTACTO
+    ========================================== -->
+    <section class="contact-section" id="contacto">
+
+        <div class="container contact-grid">
+
+            <!-- Ubicación -->
+
+            <div class="contact-column">
+
+                <div class="contact-title">
+
+                    <span class="material-symbols-outlined">
+                        location_on
+                    </span>
+
+                    <h3>VISÍTANOS</h3>
+
+                </div>
+
+                <div class="map">
+
+                    <iframe
+                        src="https://maps.google.com/maps?q=-14.269268,-71.2280531&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                        width="100%"
+                        height="220"
+                        style="border: 0; border-radius: 8px;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Ubicación de El Fogón"
+                    ></iframe>
+
+                </div>
+
+                <p class="address">
+                    Av. Manuel Callo Zevallos N.301
+                </p>
+
+            </div>
+
+
+            <!-- Contacto -->
+
+            <div class="contact-column">
+
+                <div class="contact-title">
+
+                    <span class="material-symbols-outlined">
+                        call
+                    </span>
+
+                    <h3>CONTÁCTANOS</h3>
+
+                </div>
+
+                <div class="contact-info">
+
+                    <a
+                        href="https://wa.me/51945593731"
+                        target="_blank"
+                        class="contact-phone"
+                    >
+
+                        <span class="material-symbols-outlined">
+                            phone
+                        </span>
+
+                        945 593 731
+
+                    </a>
+
+                    <a
+                        href="https://wa.me/51910795135"
+                        target="_blank"
+                        class="contact-phone"
+                    >
+
+                        <span class="material-symbols-outlined">
+                            call
+                        </span>
+
+                        910 795 135
+
+                    </a>
+
+                </div>
+
+
+                <div class="social-title">
+                    Síguenos en redes
+                </div>
+
+                <div class="socials">
+
+                    <a href="https://www.facebook.com/elfogon.polleriasicuani/" target="_blank" aria-label="Facebook">
+                        <span class="material-symbols-outlined">
+                            public
+                        </span>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <span class="material-symbols-outlined">
+                            photo_camera
+                        </span>
+                    </a>
+
+                    <a href="#" aria-label="TikTok">
+                        <span class="material-symbols-outlined">
+                            music_note
+                        </span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Horario -->
+
+            <div class="contact-column">
+
+                <div class="contact-title">
+
+                    <span class="material-symbols-outlined">
+                        schedule
+                    </span>
+
+                    <h3>HORARIO DE ATENCIÓN</h3>
+
+                </div>
+
+                <div class="schedule">
+
+                    <strong>
+                        Lunes a Miércoles
+                    </strong>
+
+                    <span>
+                        10:00 a.m. – 10:30 p.m.
+                    </span>
+
+                </div>
+
+                <a href="https://wa.me/51945593731" class="whatsapp-button" target="_blank">
+
+                    <span class="material-symbols-outlined">
+                        chat
+                    </span>
+
+                    PEDIR POR WHATSAPP
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <p>
+                © 2026 El Fogón - Pollos a la Brasa.
+                Todos los derechos reservados.
+            </p>
+
+            <p>
+                Sabor que reúne a todos.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="../js/js.js"></script>
+    <script src="../js/galeria.js"></script>
+
+</body>
+</html>

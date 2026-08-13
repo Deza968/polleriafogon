@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../favicon.png">
+
+    <title>Nuestra Carta | El Fogón</title>
+
+    <meta
+        name="description"
+        content="Carta completa de El Fogón - Pollos a la Brasa. Pollo a la brasa, pollos mixtos, broaster, caldos, acompañamientos, salchipapas y bebidas."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Material Symbols -->
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+    <header class="header" id="header">
+
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo">
+
+                <div class="logo-icon">
+                    <img src="../img/logo.jpeg" alt="Logo El Fogón">
+                </div>
+
+                <div class="logo-text">
+
+                    <strong>EL FOGÓN</strong>
+                    <span>POLLOS A LA BRASA</span>
+                </div>
+
+            </a>
+
+            <nav class="nav" id="nav">
+
+                <a href="../index.html#inicio" class="nav-link">
+                    Inicio
+                </a>
+
+                <a href="../index.html#carta" class="nav-link active">
+                    Carta
+                </a>
+
+                <a href="nosotros.html" class="nav-link">
+                    Nosotros
+                </a>
+
+                <a href="galeria.html" class="nav-link">
+                    Galería
+                </a>
+
+                <a href="contacto.html" class="nav-link">
+                    Contacto
+                </a>
+
+            </nav>
+
+            <a href="https://wa.me/51910795135" target="_blank" class="header-button">
+                <span class="material-symbols-outlined">
+                    call
+                </span>
+
+                <div>
+                    <small>PEDIDOS</small>
+                    <strong>910 795 135</strong>
+                </div>
+            </a>
+
+            <button class="menu-button" id="menuButton">
+                <span class="material-symbols-outlined">
+                    menu
+                </span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         BANNER CARTA
+    ========================================== -->
+    <section class="hero carta-hero">
+
+        <div class="hero-slide active" style="background-image: url('../img/pollos.png')"></div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    <span></span>
+                    NUESTRA CARTA
+                </div>
+
+                <h1>
+                    LO MÁS PEDIDO
+                    <br>
+                    <span>Y MUCHO MÁS</span>
+                </h1>
+
+                <p>
+                    Explora toda nuestra carta completa:
+                    pollos a la brasa, mixtos, broaster, caldos,
+                    acompañamientos, salchipapas y bebidas.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         CARTA COMPLETA
+    ========================================== -->
+    <main class="menu-section carta-section" id="carta-completa">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span class="section-subtitle">
+                    CARTA COMPLETA
+                </span>
+
+                <h2>
+                    ELIGE TU PLATO
+                </h2>
+
+                <div class="section-line"></div>
+
+            </div>
+
+
+            <!-- Categorías -->
+            <div class="categories">
+
+                <button class="category active" data-category="pollos">
+
+                    <span class="material-symbols-outlined">
+                        outdoor_grill
+                    </span>
+
+                    <span>Pollos a la Brasa</span>
+
+                </button>
+
+                <button class="category" data-category="mixtos">
+
+                    <span class="material-symbols-outlined">
+                        set_meal
+                    </span>
+
+                    <span>Pollos Mixtos</span>
+
+                </button>
+
+                <button class="category" data-category="broaster">
+
+                    <span class="material-symbols-outlined">
+                        skillet
+                    </span>
+
+                    <span>Broaster</span>
+
+                </button>
+
+                <button class="category" data-category="chifa">
+
+                    <span class="material-symbols-outlined">
+                        ramen_dining
+                    </span>
+
+                    <span>Chifa</span>
+
+                </button>
+
+                <button class="category" data-category="segundos">
+
+                    <span class="material-symbols-outlined">
+                        dinner_dining
+                    </span>
+
+                    <span>Platos Fuertes</span>
+
+                </button>
+
+                <button class="category" data-category="caldos">
+
+                    <span class="material-symbols-outlined">
+                        soup_kitchen
+                    </span>
+
+                    <span>Caldos</span>
+
+                </button>
+
+                <button class="category" data-category="acompanamientos">
+
+                    <span class="material-symbols-outlined">
+                        fastfood
+                    </span>
+
+                    <span>Acompañamientos</span>
+
+                </button>
+
+                <button class="category" data-category="salchipapas">
+
+                    <span class="material-symbols-outlined">
+                        kebab_dining
+                    </span>
+
+                    <span>Salchipapas</span>
+
+                </button>
+
+                <button class="category" data-category="bebidas">
+
+                    <span class="material-symbols-outlined">
+                        local_cafe
+                    </span>
+
+                    <span>Bebidas</span>
+
+                </button>
+
+                <button class="category" data-category="mates">
+
+                    <span class="material-symbols-outlined">
+                        coffee
+                    </span>
+
+                    <span>Mates e Infusiones</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- Productos -->
+            <div class="products-grid" id="productsGrid">
+
+                <h2 class="menu-section-title">
+                    <span class="material-symbols-outlined">outdoor_grill</span>
+                    Pollos a la Brasa
+                </h2>
+
+                <!-- POLLOS A LA BRASA -->
+
+                <article class="product-card" data-category="pollos">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=800&q=80"
+                            alt="1/8 de Brasa"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>1/8 de Brasa</h3>
+
+                        <p>
+                            Porción personal con papas y ensalada.
+                        </p>
+
+                        <strong class="price">
+                            S/ 12.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="pollos">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1598514982901-ae627e4f5f6c?auto=format&fit=crop&w=800&q=80"
+                            alt="1/4 de Brasa"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>1/4 de Brasa</h3>
+
+                        <p>
+                            Pollo a la brasa acompañado de papas y ensalada.
+                        </p>
+
+                        <strong class="price">
+                            S/ 22.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="pollos">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=800&q=80"
+                            alt="1/2 Pollo"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>1/2 Pollo</h3>
+
+                        <p>
+                            Medio pollo acompañado de papas y ensalada.
+                        </p>
+
+                        <strong class="price">
+                            S/ 43.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="pollos">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=800&q=80"
+                            alt="1 Pollo Entero"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>1 Pollo Entero</h3>
+
+                        <p>
+                            Pollo entero a la brasa con papas y ensalada.
+                        </p>
+
+                        <strong class="price">
+                            S/ 85.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h2 class="menu-section-title">
+                    <span class="material-symbols-outlined">set_meal</span>
+                    Pollos Mixtos
+                </h2>
+
+                <!-- POLLOS MIXTOS -->
+
+                <article class="product-card" data-category="mixtos">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1598515213692-5f252f75d2c9?auto=format&fit=crop&w=800&q=80"
+                            alt="1/8 Mixto"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>1/8 Mixto</h3>
+
+                        <p>
+                            Porción personal de pollo a la brasa mixto.
+                        </p>
+
+                        <strong class="price">
+                            S/ 13.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="mixtos">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1598515213692-5f252f75d2c9?auto=format&fit=crop&w=800&q=80"
+                            alt="1/4 Mixto"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>1/4 Mixto</h3>
+
+                        <p>
+                            Pollo a la brasa combinado con nuestra especialidad.
+                        </p>
+
+                        <strong class="price">
+                            S/ 24.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h2 class="menu-section-title">
+                    <span class="material-symbols-outlined">skillet</span>
+                    Broaster
+                </h2>
+
+                <!-- BROASTER -->
+
+                <article class="product-card" data-category="broaster">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=800&q=80"
+                            alt="1 Broaster"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>1 Broaster</h3>
+
+                        <p>
+                            Crujiente por fuera, jugoso por dentro.
+                        </p>
+
+                        <strong class="price">
+                            S/ 14.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="broaster">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=800&q=80"
+                            alt="1 Broaster Mixto"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>1 Broaster Mixto</h3>
+
+                        <p>
+                            Broaster combinado con nuestra especialidad.
+                        </p>
+
+                        <strong class="price">
+                            S/ 15.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h2 class="menu-section-title">
+                    <span class="material-symbols-outlined">ramen_dining</span>
+                    Chifa
+                </h2>
+
+                <!-- CHIFA -->
+
+                <article class="product-card" data-category="chifa">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80"
+                            alt="Chaufa"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Chaufa</h3>
+
+                        <p>
+                            Arroz chaufa con la sazón de El Fogón.
+                        </p>
+
+                        <strong class="price">
+                            S/ 14.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="chifa">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80"
+                            alt="Porción de Chaufa"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Porción de Chaufa</h3>
+
+                        <p>
+                            Porción individual de arroz chaufa.
+                        </p>
+
+                        <strong class="price">
+                            S/ 6.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h2 class="menu-section-title">
+                    <span class="material-symbols-outlined">dinner_dining</span>
+                    Platos Fuertes
+                </h2>
+
+                <!-- PLATOS FUERTES -->
+
+                <article class="product-card" data-category="segundos">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+                            alt="Milaneza"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Milaneza</h3>
+
+                        <p>
+                            Milaneza crocante con papas y ensalada.
+                        </p>
+
+                        <strong class="price">
+                            S/ 18.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h2 class="menu-section-title">
+                    <span class="material-symbols-outlined">soup_kitchen</span>
+                    Caldos
+                </h2>
+
+                <!-- CALDOS -->
+
+                <article class="product-card" data-category="caldos">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80"
+                            alt="Caldo de Pollo"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Caldo de Pollo</h3>
+
+                        <p>
+                            Caldo de pollo casero con fideos y hierbas.
+                        </p>
+
+                        <strong class="price">
+                            S/ 13.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="caldos">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1604909052743-94e838986d24?auto=format&fit=crop&w=800&q=80"
+                            alt="Aguadito Especial"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Aguadito Especial</h3>
+
+                        <p>
+                            Aguadito de pollo bien sazonado.
+                        </p>
+
+                        <strong class="price">
+                            S/ 9.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h2 class="menu-section-title">
+                    <span class="material-symbols-outlined">fastfood</span>
+                    Acompañamientos
+                </h2>
+
+                <!-- ACOMPAÑAMIENTOS -->
+
+                <article class="product-card" data-category="acompanamientos">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80"
+                            alt="Porción de Papa"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Porción de Papa</h3>
+
+                        <p>
+                            Papas doradas y crujientes.
+                        </p>
+
+                        <strong class="price">
+                            S/ 6.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="acompanamientos">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80"
+                            alt="Porción de Ensalada"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Porción de Ensalada</h3>
+
+                        <p>
+                            Ensalada fresca de la casa.
+                        </p>
+
+                        <strong class="price">
+                            S/ 8.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h2 class="menu-section-title">
+                    <span class="material-symbols-outlined">kebab_dining</span>
+                    Salchipapas
+                </h2>
+
+                <!-- SALCHIPAPAS -->
+
+                <article class="product-card" data-category="salchipapas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80"
+                            alt="Salchipapa"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Salchipapa</h3>
+
+                        <p>
+                            Salchichas con papas fritas y salsas.
+                        </p>
+
+                        <strong class="price">
+                            S/ 9.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="salchipapas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80"
+                            alt="Salchi Brasa"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Salchi Brasa</h3>
+
+                        <p>
+                            Salchichas y pollo a la brasa con papas.
+                        </p>
+
+                        <strong class="price">
+                            S/ 16.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h2 class="menu-section-title">
+                    <span class="material-symbols-outlined">local_cafe</span>
+                    Bebidas
+                </h2>
+
+                <h3 class="menu-sub-title">Coca Cola e Inca Kola</h3>
+
+                <!-- BEBIDAS -->
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="Coca Cola Personal"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Coca Cola Personal</h3>
+
+                        <p>
+                            Gaseosa fría personal.
+                        </p>
+
+                        <strong class="price">
+                            S/ 2.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="Coca Cola 1/2 Litro"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Coca Cola 1/2 Litro</h3>
+
+                        <p>
+                            Gaseosa fría de 1/2 litro.
+                        </p>
+
+                        <strong class="price">
+                            S/ 4.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="Coca Cola 1 Litro"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Coca Cola 1 Litro</h3>
+
+                        <p>
+                            Gaseosa fría de 1 litro.
+                        </p>
+
+                        <strong class="price">
+                            S/ 8.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="Coca Cola 2 Litros"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Coca Cola 2 Litros</h3>
+
+                        <p>
+                            Gaseosa fría de 2 litros.
+                        </p>
+
+                        <strong class="price">
+                            S/ 12.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="Inca Kola Personal"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Inca Kola Personal</h3>
+
+                        <p>
+                            Gaseosa fría personal.
+                        </p>
+
+                        <strong class="price">
+                            S/ 2.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="Inca Kola 1/2 Litro"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Inca Kola 1/2 Litro</h3>
+
+                        <p>
+                            Gaseosa fría de 1/2 litro.
+                        </p>
+
+                        <strong class="price">
+                            S/ 4.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="Inca Kola 1 Litro"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Inca Kola 1 Litro</h3>
+
+                        <p>
+                            Gaseosa fría de 1 litro.
+                        </p>
+
+                        <strong class="price">
+                            S/ 8.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="Inca Kola 2 Litros"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Inca Kola 2 Litros</h3>
+
+                        <p>
+                            Gaseosa fría de 2 litros.
+                        </p>
+
+                        <strong class="price">
+                            S/ 12.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h3 class="menu-sub-title">KR</h3>
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="KR Personal"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>KR Personal</h3>
+
+                        <p>
+                            Gaseosa KR personal.
+                        </p>
+
+                        <strong class="price">
+                            S/ 1.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="KR 1 Litro"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>KR 1 Litro</h3>
+
+                        <p>
+                            Gaseosa KR de 1 litro.
+                        </p>
+
+                        <strong class="price">
+                            S/ 5.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="KR 2 Litros"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>KR 2 Litros</h3>
+
+                        <p>
+                            Gaseosa KR de 2 litros.
+                        </p>
+
+                        <strong class="price">
+                            S/ 7.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+                            alt="KR 3 Litros"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>KR 3 Litros</h3>
+
+                        <p>
+                            Gaseosa KR de 3 litros.
+                        </p>
+
+                        <strong class="price">
+                            S/ 10.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h3 class="menu-sub-title">Escocesa</h3>
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1543258103-a62bdc069871?auto=format&fit=crop&w=800&q=80"
+                            alt="Escocesa 1/2 Litro"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Escocesa 1/2 Litro</h3>
+
+                        <p>
+                            Gaseosa escocesa de 1/2 litro.
+                        </p>
+
+                        <strong class="price">
+                            S/ 5.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1543258103-a62bdc069871?auto=format&fit=crop&w=800&q=80"
+                            alt="Escocesa 1 Litro"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Escocesa 1 Litro</h3>
+
+                        <p>
+                            Gaseosa escocesa de 1 litro.
+                        </p>
+
+                        <strong class="price">
+                            S/ 10.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1543258103-a62bdc069871?auto=format&fit=crop&w=800&q=80"
+                            alt="Escocesa 2 Litros"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Escocesa 2 Litros</h3>
+
+                        <p>
+                            Gaseosa escocesa de 2 litros.
+                        </p>
+
+                        <strong class="price">
+                            S/ 15.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h3 class="menu-sub-title">Agua Mineral</h3>
+
+                <article class="product-card" data-category="bebidas">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=800&q=80"
+                            alt="Agua Mineral"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Agua Mineral</h3>
+
+                        <p>
+                            Agua mineral fresca.
+                        </p>
+
+                        <strong class="price">
+                            S/ 2.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <h2 class="menu-section-title">
+                    <span class="material-symbols-outlined">coffee</span>
+                    Mates e Infusiones
+                </h2>
+
+                <!-- MATES E INFUSIONES -->
+
+                <article class="product-card" data-category="mates">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80"
+                            alt="Un Café"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Un Café</h3>
+
+                        <p>
+                            Café pasado recién preparado.
+                        </p>
+
+                        <strong class="price">
+                            S/ 3.00
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card" data-category="mates">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=800&q=80"
+                            alt="Mate"
+                        >
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Mate</h3>
+
+                        <p>
+                            Mate caliente de la casa.
+                        </p>
+
+                        <strong class="price">
+                            S/ 2.50
+                        </strong>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="menu-button-container">
+
+                <a href="https://wa.me/51945593731" target="_blank" class="btn btn-menu">
+                    PEDIR POR WHATSAPP
+
+                    <span class="material-symbols-outlined">
+                        chat
+                    </span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================================
+         CONTACTO
+    ========================================== -->
+    <section class="contact-section" id="contacto">
+
+        <div class="container contact-grid">
+
+            <!-- Ubicación -->
+
+            <div class="contact-column">
+
+                <div class="contact-title">
+
+                    <span class="material-symbols-outlined">
+                        location_on
+                    </span>
+
+                    <h3>VISÍTANOS</h3>
+
+                </div>
+
+                <div class="map">
+
+                    <iframe
+                        src="https://maps.google.com/maps?q=-14.269268,-71.2280531&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                        width="100%"
+                        height="220"
+                        style="border: 0; border-radius: 8px;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Ubicación de El Fogón"
+                    ></iframe>
+
+                </div>
+
+                <p class="address">
+                    Av. Manuel Callo Zevallos N.301
+                </p>
+
+            </div>
+
+
+            <!-- Contacto -->
+
+            <div class="contact-column">
+
+                <div class="contact-title">
+
+                    <span class="material-symbols-outlined">
+                        call
+                    </span>
+
+                    <h3>CONTÁCTANOS</h3>
+
+                </div>
+
+                <div class="contact-info">
+
+                    <a
+                        href="https://wa.me/51945593731"
+                        target="_blank"
+                        class="contact-phone"
+                    >
+
+                        <span class="material-symbols-outlined">
+                            phone
+                        </span>
+
+                        945 593 731
+
+                    </a>
+
+                    <a
+                        href="https://wa.me/51910795135"
+                        target="_blank"
+                        class="contact-phone"
+                    >
+
+                        <span class="material-symbols-outlined">
+                            call
+                        </span>
+
+                        910 795 135
+
+                    </a>
+
+                </div>
+
+
+                <div class="social-title">
+                    Síguenos en redes
+                </div>
+
+                <div class="socials">
+
+                    <a href="https://www.facebook.com/elfogon.polleriasicuani/" target="_blank" aria-label="Facebook">
+                        <span class="material-symbols-outlined">
+                            public
+                        </span>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <span class="material-symbols-outlined">
+                            photo_camera
+                        </span>
+                    </a>
+
+                    <a href="#" aria-label="TikTok">
+                        <span class="material-symbols-outlined">
+                            music_note
+                        </span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Horario -->
+
+            <div class="contact-column">
+
+                <div class="contact-title">
+
+                    <span class="material-symbols-outlined">
+                        schedule
+                    </span>
+
+                    <h3>HORARIO DE ATENCIÓN</h3>
+
+                </div>
+
+                <div class="schedule">
+
+                    <strong>
+                        Lunes a Miércoles
+                    </strong>
+
+                    <span>
+                        10:00 a.m. – 10:30 p.m.
+                    </span>
+
+                </div>
+
+                <a href="https://wa.me/51945593731" class="whatsapp-button" target="_blank">
+
+                    <span class="material-symbols-outlined">
+                        chat
+                    </span>
+
+                    PEDIR POR WHATSAPP
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <p>
+                © 2026 El Fogón - Pollos a la Brasa.
+                Todos los derechos reservados.
+            </p>
+
+            <p>
+                Sabor que reúne a todos.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="../js/js.js"></script>
+
+</body>
+</html>
